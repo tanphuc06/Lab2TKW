@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thanh toán | Shop Sport</title>
+  <link rel="stylesheet" href="/Styles/styles.css" />
+  <link rel="stylesheet" href="/Styles/checkout.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- ===== TOPBAR ===== -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fa fa-envelope"></i> hello@shopsport.vn</span>
+        <span class="sep">|</span>
+        <span>Miễn phí giao hàng cho đơn trên 1.000.000₫</span>
+      </div>
+      <div class="topbar-right">
+        <div class="socials">
+          <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="youtube"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="auth">
+          <a href="#">Đăng nhập</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-wrap">
+        <a href="/index.html" class="logo">
+          <img src="/Images/logo.png" alt="Shop Sport">
+          <span class="logo-text">SHOP <strong>SPORT</strong></span>
+        </a>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/shop.html">Shop</a></li>
+          <li class="has-dropdown">
+            <a href="#">Pages <i class="fa fa-caret-down caret"></i></a>
+            <ul class="dropdown">
+              <li><a href="/shop-detail.html">Chi tiết sản phẩm</a></li>
+              <li><a href="/cart.html">Giỏ hàng</a></li>
+              <li ><a href="/checkout.html">Thanh toán</a></li>
+              <li><a href="/blog-detail.html">Blog</a></li>
+            </ul>
+          </li>
+          <li><a href="/blog.html">Blog</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="hotline">
+          <i class="fa fa-phone"></i>
+          <div>
+            <div class="small">Hotline</div>
+            <div class="big">0909 999 999</div>
+          </div>
+        </div>
+
+        <div class="cart">
+          <a href="/cart.html" aria-label="Giỏ hàng"><i class="fa fa-shopping-bag"></i><span class="cart-count">3</span></a>
+        </div>
+
+        <button class="mobile-toggle" aria-label="Mở menu"><i class="fa fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== BANNER ===== -->
+  <section class="banner">
+    <img src="/images/checkout-banner.webp" alt="Banner Thanh Toán" class="banner-img">
+    <div class="banner-text">
+      <h2>THANH TOÁN</h2>
+      <p>Hoàn tất đơn hàng của bạn tại Shop Sport</p>
+    </div>
+  </section>
+
+  <!-- ===== CHECKOUT SECTION ===== -->
+  <section class="checkout">
+    <div class="container">
+      <h2>Thông tin thanh toán</h2>
+      <form class="checkout-form">
+        <div class="form-group">
+          <label for="name">Họ tên*</label>
+          <input id="name" type="text" placeholder="Nhập họ và tên" required>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Địa chỉ*</label>
+          <input id="address" type="text" placeholder="Số nhà, đường, quận..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Số điện thoại*</label>
+          <input id="phone" type="tel" placeholder="Nhập số điện thoại" required>
+        </div>
+
+        <div class="form-group">
+          <label for="note">Ghi chú đơn hàng</label>
+          <textarea id="note" placeholder="Ghi chú thêm (nếu có)..."></textarea>
+        </div>
+
+        <div class="order-summary">
+          <h3>Đơn hàng của bạn</h3>
+          <ul>
+            <li>Giày thể thao Nike Air <span>1.200.000₫</span></li>
+            <li>Áo CLB Liverpool <span>900.000₫</span></li>
+            <li><strong>Tổng cộng</strong> <strong>2.100.000₫</strong></li>
+          </ul>
+          <button type="submit" class="btn-order">Đặt hàng</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="col">
+        <h4>Về Shop Sport</h4>
+        <p>Shop Sport — chuyên đồ thể thao chính hãng: Nike, Adidas, Puma, Under Armour. Miễn phí giao hàng & đổi trả 7 ngày.</p>
+      </div>
+
+      <div class="col">
+        <h4>Liên hệ</h4>
+        <ul class="contact-list">
+          <li><i class="fa fa-map-marker-alt"></i> 123 Đường Thể Thao, TP.HCM</li>
+          <li><i class="fa fa-phone"></i> 0909 999 999</li>
+          <li><i class="fa fa-envelope"></i> hello@shopsport.vn</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>Newsletter</h4>
+        <p>Nhận khuyến mãi & sản phẩm mới.</p>
+        <form class="newsletter">
+          <input type="email" placeholder="Nhập email của bạn" />
+          <button class="btn-primary" type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year"></span> Shop Sport. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelector('.mobile-toggle').addEventListener('click', function () {
+    document.querySelector('.main-nav').classList.toggle('open');
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const currentPath = window.location.pathname;
+
+  const pagesGroup = [
+    '/shop-detail.html',
+    '/cart.html',
+    '/checkout.html',
+    '/blog-detail.html'
+  ];
+
+  if (pagesGroup.includes(currentPath)) {
+    const pagesLink = document.querySelector('.main-nav .has-dropdown > a');
+    if (pagesLink) {
+      pagesLink.style.color = '#ff6600'; // màu cam
+      
+    }
+  }
+  </script>
+</body>
+</html>
